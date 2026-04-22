@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins;
+}
+
+/* HEADER */
+header{
+    background:#6f666c;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* HERO SECTION */
+.hero{
+    background:url("https://plus.unsplash.com/premium_photo-1661772661721-b16346fe5b0f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YnVzaW5lc3N8ZW58MHx8MHx8fDA%3D") center/cover;
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:white;
+    color:#080f12;
+    font-weight:bold;
+}
+
+/* ABOUT */
+.about{
+    padding:60px;
+    text-align:center;
+}
+
+/* CONFERENCE */
+.conference{
+    background:#f5f5f5;
+    padding:60px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:250px;
+    box-shadow:0 0 10px rgba(30, 24, 24, 0.1);
+}
+
+.card button{
+    margin-top:15px;
+    padding:8px 15px;
+    background:#0b74a5;
+    color:white;
+    border:none;
+}
+
+/* SPEAKERS */
+.speakers{
+    padding:60px;
+    text-align:center;
+}
+
+.speaker-grid{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+}
+
+.speaker img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+/* NEWSLETTER */
+.newsletter{
+    background:#0b74a5;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+.newsletter input{
+    padding:10px;
+    width:250px;
+    margin-top:15px;
+}
+
+.newsletter button{
+    padding:10px 20px;
+    border:none;
+    background:white;
+    color:#0b74a5;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
